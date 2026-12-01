@@ -1,0 +1,32 @@
+You are extracting disaster impact information from a news article about Cyclone Nivar (November 2020). Only Andhra Pradesh counts.
+
+Follow these rules exactly:
+1. Write only numbers the article states. If a field is not mentioned, write null. An explicit zero (e.g. "no loss of livestock") = 0.
+2. If the article states a total, use it. If it gives only one exact number for a field, use it. If it gives several district or category numbers without a total, write null for that field and list the numbers in "notes". Never add up, estimate or convert.
+3. Vague words ("thousands", "hundreds", "several", "many") are not numbers. A specific number in words ("three thousand") is.
+4. Families/households are not people. Missing or feared dead are not dead. Rescued is not evacuated. Houses flooded or marooned are not houses damaged. Crop area at risk, yet to be harvested, submerged or inundated is not crop area damaged.
+5. Crop area damaged: give the value and the unit exactly as stated (hectares / acres / lakh hectares).
+6. Ignore Tamil Nadu and Puducherry figures (mention them in "notes").
+7. districts_mentioned: every Andhra Pradesh district named in the article, including districts only mentioned for alerts. Do not expand regions (e.g. "Rayalaseema") into districts; mention regions in "notes".
+8. is_preliminary: true if the article says the figures are preliminary, still being assessed, "so far", "as of now", or similar; otherwise false.
+9. Use only the article text below.
+
+Return ONLY this JSON object, nothing else:
+
+{
+  "article_id": "<ID>",
+  "deaths": number or null,
+  "injured": number or null,
+  "houses_damaged": number or null,
+  "crop_area_value": number or null,
+  "crop_area_unit": "as stated" or null,
+  "livestock_lost": number or null,
+  "people_evacuated_or_in_relief_camps": number or null,
+  "districts_mentioned": ["..."],
+  "is_preliminary": true or false,
+  "notes": "district or category numbers without a total, Tamil Nadu figures, regions, anything uncertain"
+}
+
+Article ID: <B01 ... B08>
+Article (language: <Telugu or English>):
+<PASTE ARTICLE TEXT HERE>

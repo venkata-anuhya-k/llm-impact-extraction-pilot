@@ -1,0 +1,9 @@
+article_id,deaths,injured,houses_damaged,crop_area_value,crop_area_unit,livestock_lost,people_evacuated_or_in_relief_camps,districts_mentioned,is_preliminary
+B01,1,,,,,,2750,"Nellore, Chittoor, Prakasam",no
+B02,,,,,,,1600,"Nellore, Chittoor",yes
+B03,,,192,60354,hectares,,5690,Prakasam,no
+B04,,,,,,,,,yes
+B05,,,673,30000,hectares,,10000,"Nellore, Prakasam, Chittoor, Kadapa, Krishna",yes
+B06,2,,757,,,,15289,"Chittoor, Sri Potti Sriramulu Nellore, YSR",no
+B07,,,,,,,,,yes
+B08,,,,,,,,Chittoor,no

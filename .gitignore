@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# never commit article texts
+*.xlsx
+data/texts/

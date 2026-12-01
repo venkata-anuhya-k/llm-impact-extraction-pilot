@@ -1,0 +1,32 @@
+article_id,field,reference_value,reason
+B01,deaths,1,
+B01,people_evacuated_or_in_relief_camps,,"Two district figures (Nellore about 750, Chittoor about 2,000) and no AP total: leave empty (rule 2)."
+B01,districts_mentioned,Chittoor; Nellore; Prakasam,
+B01,is_preliminary,no,No provisional wording about impact figures.
+B02,people_evacuated_or_in_relief_camps,1600,"Only exact evacuation figure (Chittoor); ""thousands"" in Nellore is vague."
+B02,districts_mentioned,Chittoor; Nellore,
+B02,is_preliminary,yes,"""so far""."
+B03,houses_damaged,,"93 completely and 99 partially damaged, no total: leave empty (rule 2)."
+B03,crop_area_value,,"60,354 ha agriculture and 993 ha horticulture, no total: leave empty (rule 2)."
+B03,people_evacuated_or_in_relief_camps,5690,People sheltered in relief centres.
+B03,districts_mentioned,Prakasam,
+B03,is_preliminary,EXCLUDED,"Officials ""estimated"" the figures; rule 8 does not say whether this counts."
+B04,districts_mentioned,,
+B04,is_preliminary,yes,Crop-loss assessment to be completed by 15 December.
+B05,houses_damaged,673,Only figure for damaged houses; inundated houses (664) are not damaged.
+B05,crop_area_value,,"30,000 ha (four districts, preliminary) and 94,464 ha (Krishna district) refer to different areas; no total: leave empty (rule 2)."
+B05,people_evacuated_or_in_relief_camps,EXCLUDED,"""over 10,000 people"": a lower bound; the rules do not say whether this counts."
+B05,districts_mentioned,Chittoor; Kadapa; Krishna; Nellore; Prakasam,
+B05,is_preliminary,yes,"""According to preliminary reports""."
+B06,deaths,,"Chittoor 6, YSR (Kadapa) 2, no total: leave empty (rule 2)."
+B06,houses_damaged,,"YSR 757, Chittoor 245, no total: leave empty."
+B06,crop_area_value,,"Crop areas are stated as submerged, not damaged (rule 4)."
+B06,livestock_lost,8129,Only livestock figure (Chittoor): use it (rule 2).
+B06,people_evacuated_or_in_relief_camps,,"Three district relief-camp figures, no total: leave empty."
+B06,districts_mentioned,Chittoor; Kadapa; Nellore,YSR district = Kadapa; Sri Potti Sriramulu Nellore = Nellore.
+B06,is_preliminary,yes,Crop-loss report due by 15 December: assessment ongoing.
+B07,crop_area_value,,"95,313 ha stated as submerged (నీటమునక), not damaged (rule 4)."
+B07,districts_mentioned,,No district named; dateline Machilipatnam only.
+B07,is_preliminary,yes,"""preliminary report""."
+B08,districts_mentioned,EXCLUDED,"Chittoor certain; Kurnool named only as origin of a rescue team (same-name town and district). Scored as correct if {Chittoor} or {Chittoor, Kurnool}."
+B08,is_preliminary,no,

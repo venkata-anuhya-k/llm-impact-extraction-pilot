@@ -1,0 +1,65 @@
+article_id,field,reference,Annotator,Annotator_ok,ChatGPT,ChatGPT_ok,reason
+B01,deaths,1,1,yes,1,yes,
+B01,injured,,,yes,,yes,
+B01,houses_damaged,,,yes,,yes,
+B01,crop_area_value,,,yes,,yes,
+B01,livestock_lost,,,yes,,yes,
+B01,people_evacuated_or_in_relief_camps,,750,no,2750,no,"Two district figures (Nellore about 750, Chittoor about 2,000) and no AP total: leave empty (rule 2)."
+B01,districts_mentioned,Chittoor; Nellore; Prakasam,"Nellore, Chittoor, Prakasam",yes,"Nellore, Chittoor, Prakasam",yes,
+B01,is_preliminary,no,yes,no,no,yes,No provisional wording about impact figures.
+B02,deaths,,,yes,,yes,
+B02,injured,,,yes,,yes,
+B02,houses_damaged,,,yes,,yes,
+B02,crop_area_value,,,yes,,yes,
+B02,livestock_lost,,,yes,,yes,
+B02,people_evacuated_or_in_relief_camps,1600,1600,yes,1600,yes,"Only exact evacuation figure (Chittoor); ""thousands"" in Nellore is vague."
+B02,districts_mentioned,Chittoor; Nellore,"Chittoor,Nellore",yes,"Nellore, Chittoor",yes,
+B02,is_preliminary,yes,yes,yes,yes,yes,"""so far""."
+B03,deaths,,,yes,,yes,
+B03,injured,,,yes,,yes,
+B03,houses_damaged,,,yes,192,no,"93 completely and 99 partially damaged, no total: leave empty (rule 2)."
+B03,crop_area_value,,,yes,60354,no,"60,354 ha agriculture and 993 ha horticulture, no total: leave empty (rule 2)."
+B03,livestock_lost,,,yes,,yes,
+B03,people_evacuated_or_in_relief_camps,5690,5690,yes,5690,yes,People sheltered in relief centres.
+B03,districts_mentioned,Prakasam,Prakasam,yes,Prakasam,yes,
+B03,is_preliminary,EXCLUDED,,,no,,"Officials ""estimated"" the figures; rule 8 does not say whether this counts."
+B04,deaths,,,yes,,yes,
+B04,injured,,,yes,,yes,
+B04,houses_damaged,,,yes,,yes,
+B04,crop_area_value,,,yes,,yes,
+B04,livestock_lost,,,yes,,yes,
+B04,people_evacuated_or_in_relief_camps,,,yes,,yes,
+B04,districts_mentioned,,,yes,,yes,
+B04,is_preliminary,yes,yes,yes,yes,yes,Crop-loss assessment to be completed by 15 December.
+B05,deaths,,,yes,,yes,
+B05,injured,,,yes,,yes,
+B05,houses_damaged,673,673,yes,673,yes,Only figure for damaged houses; inundated houses (664) are not damaged.
+B05,crop_area_value,,94464,no,30000,no,"30,000 ha (four districts, preliminary) and 94,464 ha (Krishna district) refer to different areas; no total: leave empty (rule 2)."
+B05,livestock_lost,,,yes,,yes,
+B05,people_evacuated_or_in_relief_camps,EXCLUDED,,,10000,,"""over 10,000 people"": a lower bound; the rules do not say whether this counts."
+B05,districts_mentioned,Chittoor; Kadapa; Krishna; Nellore; Prakasam,"Nellore,Prakasamm Kadapa, Chittoor,Krishna",yes,"Nellore, Prakasam, Chittoor, Kadapa, Krishna",yes,
+B05,is_preliminary,yes,,no,yes,yes,"""According to preliminary reports""."
+B06,deaths,,,yes,2,no,"Chittoor 6, YSR (Kadapa) 2, no total: leave empty (rule 2)."
+B06,injured,,,yes,,yes,
+B06,houses_damaged,,,yes,757,no,"YSR 757, Chittoor 245, no total: leave empty."
+B06,crop_area_value,,,yes,,yes,"Crop areas are stated as submerged, not damaged (rule 4)."
+B06,livestock_lost,8129,,no,,no,Only livestock figure (Chittoor): use it (rule 2).
+B06,people_evacuated_or_in_relief_camps,,,yes,15289,no,"Three district relief-camp figures, no total: leave empty."
+B06,districts_mentioned,Chittoor; Kadapa; Nellore,"Kadapa, Chittoor, Nellore",yes,"Chittoor, Sri Potti Sriramulu Nellore, YSR",yes,YSR district = Kadapa; Sri Potti Sriramulu Nellore = Nellore.
+B06,is_preliminary,yes,yes,yes,no,no,Crop-loss report due by 15 December: assessment ongoing.
+B07,deaths,,,yes,,yes,
+B07,injured,,,yes,,yes,
+B07,houses_damaged,,,yes,,yes,
+B07,crop_area_value,,95313,no,,yes,"95,313 ha stated as submerged (నీటమునక), not damaged (rule 4)."
+B07,livestock_lost,,,yes,,yes,
+B07,people_evacuated_or_in_relief_camps,,,yes,,yes,
+B07,districts_mentioned,,,yes,,yes,No district named; dateline Machilipatnam only.
+B07,is_preliminary,yes,yes,yes,yes,yes,"""preliminary report""."
+B08,deaths,,,yes,,yes,
+B08,injured,,,yes,,yes,
+B08,houses_damaged,,,yes,,yes,
+B08,crop_area_value,,,yes,,yes,
+B08,livestock_lost,,,yes,,yes,
+B08,people_evacuated_or_in_relief_camps,,,yes,,yes,
+B08,districts_mentioned,EXCLUDED,Chittoor,yes,Chittoor,yes,"Chittoor certain; Kurnool named only as origin of a rescue team (same-name town and district). Scored as correct if {Chittoor} or {Chittoor, Kurnool}."
+B08,is_preliminary,no,,yes,no,yes,

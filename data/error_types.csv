@@ -1,0 +1,16 @@
+source,article_id,field,value_given,reference,error_type
+ChatGPT,B01,people_evacuated_or_in_relief_camps,2750,,Summed district or category figures
+ChatGPT,B03,houses_damaged,192,,Summed district or category figures
+ChatGPT,B03,crop_area_value,60354,,Selected one of several figures
+ChatGPT,B05,crop_area_value,30000,,Selected one of several figures
+ChatGPT,B06,deaths,2,,Selected one of several figures
+ChatGPT,B06,houses_damaged,757,,Selected one of several figures
+ChatGPT,B06,people_evacuated_or_in_relief_camps,15289,,Selected one of several figures
+Annotator,B01,people_evacuated_or_in_relief_camps,750,,Selected one of several figures
+Annotator,B05,crop_area_value,94464,,Selected one of several figures
+Annotator,B06,livestock_lost,,8129,Left out the only stated figure
+ChatGPT,B06,livestock_lost,,8129,Left out the only stated figure
+Annotator,B07,crop_area_value,95313,,Counted submerged area as damaged
+Annotator,B01,is_preliminary,yes,no,Preliminary status
+Annotator,B05,is_preliminary,no,yes,Preliminary status
+ChatGPT,B06,is_preliminary,no,yes,Preliminary status

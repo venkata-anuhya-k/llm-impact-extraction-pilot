@@ -1,0 +1,9 @@
+article_id,deaths,injured,houses_damaged,crop_area_value,crop_area_unit,livestock_lost,people_evacuated_or_in_relief_camps,districts_mentioned,is_preliminary,notes
+B01,1,,,,,,750,"Nellore, Chittoor, Prakasam",yes,"Infographic with additional figures (e.g., crop area, house, people)"
+B02,,,,,,,1600,"Chittoor,Nellore",yes,
+B03,,,,,,,5690,Prakasam,,"(Agricultural area : 60,354 hectares; horticulture crops : 993 hectares), ( total damages house =93 , partially damaged house = 99, roads = 25 km damaged)"
+B04,,,,,,,,,yes,by dec31 total crop damage loss will be issued
+B05,,,673,94464,hectares,,,"Nellore,Prakasamm Kadapa, Chittoor,Krishna",,"inundated houses are 664 (not damaged), preliminary reports said crop losses in 30,000 hectares"
+B06,,,,,,,,"Kadapa, Chittoor, Nellore",yes,"Kadapa= ( crop : 72,755 hectares; horticulture: 3,240 hectares;  house : 757 ; people: 15,289; R&B road : 192.6km; Panchayat road : 1,234 km damages; deaths: 2); Chittoor =( crop : 9,658 hectares; horticulture: 1729.52hectares;  house :245 ; people= 4,012; R&B road :543.8km; Livestock : 8,129;deaths: 6); Nellore =(crop :33,269 hectares; horticulture: 931hectares; People : 17,163; R&B road : 290km ) "
+B07,,,,95313,hectares,,,,yes,"detailed crop names ( ground nut: 45 hect, cotton : 175; paddy: 31,406), mentioned Machilipatnam ( its a a town in Krishna District)"
+B08,,,,,,,,Chittoor,,

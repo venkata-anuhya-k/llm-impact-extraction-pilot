@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "LLM impact extraction pilot: Cyclone Nivar news reports (English and Telugu)"
+version: 1.0.0
+date-released: 2026-12-17
+authors:
+  - family-names: Kavalakuntla
+    given-names: Venkata Anuhya
+    orcid: "https://orcid.org/0009-0007-1109-9041"
+abstract: >-
+  A small, blind test of whether a large language model can extract disaster
+  impact figures from regional news reports as reliably as a human annotator,
+  using eight English and Telugu articles on Cyclone Nivar (2020). Results are
+  reported by error type. Article texts are not included.
+keywords:
+  - large language models
+  - information extraction
+  - disaster impacts
+  - Cyclone Nivar
+  - Telugu
+  - natural hazards
+license: MIT
+repository-code: "https://github.com/venkata-anuhya-k/llm-impact-extraction-pilot"
